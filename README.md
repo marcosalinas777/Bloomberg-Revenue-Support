@@ -1,0 +1,1 @@
+“I built visualizations to analyze revenue trends, pipeline health, client concentration, and sales productivity. I focused on linking activity metrics like calls to revenue outcomes and comparing forecasted pipeline value to actual revenue, which helps leadership make forward-looking decisions
